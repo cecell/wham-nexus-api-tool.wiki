@@ -1,0 +1,1 @@
+nexus-api-tool 0.5.2 · [Repository](https://github.com/cecell/wham-nexus-api-tool) · [Releases](https://github.com/cecell/wham-nexus-api-tool/releases) · [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/198793) · GPL-3.0 · Pages match the help text and source of 0.5.2.
