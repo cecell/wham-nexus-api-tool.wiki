@@ -38,6 +38,13 @@ PowerShell or Command Prompt ([[Installation]]).
 
 ```powershell
 setx NEXUS_API_KEY "your key"
+```
+
+The API key comes from nexusmods.com > Site preferences > API Keys; `files` doesn't need it, `desc` does. The mod id
+is the number in the mod page's address (`.../skyrimspecialedition/mods/266`). The game is Skyrim Special Edition
+unless you say otherwise ([[Concepts]]).
+
+```powershell
 nexus-api-tool files 266
 nexus-api-tool desc 266 --plain
 ```
@@ -56,10 +63,6 @@ nexus-api-tool desc 266 --plain
         "category": "main",
         ...
 ```
-
-The API key comes from nexusmods.com > Site preferences > API Keys; `files` doesn't need it, `desc` does. The mod id
-is the number in the mod page's address (`.../skyrimspecialedition/mods/266`). The game is Skyrim Special Edition
-unless you say otherwise ([[Concepts]]).
 
 ## Where next
 
