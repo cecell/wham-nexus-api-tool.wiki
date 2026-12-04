@@ -12,7 +12,8 @@ people, scripts and AI agents to call.
   bare `nexus-api-tool.exe`, and `SHA256SUMS.txt`.
 - **[Nexus Mods page](https://www.nexusmods.com/skyrimspecialedition/mods/198793)**.
 
-It is one file with no runtime dependencies, for 64-bit Windows. Unzip it into a folder of its own and run it from
+It is one file with no runtime dependencies, for 64-bit Windows (and, from the release after 0.5.2, 64-bit Linux
+and SteamOS: [[Linux and SteamOS|Linux]]). Unzip it into a folder of its own and run it from
 PowerShell or Command Prompt ([[Installation]]).
 
 ## What it does

@@ -3,6 +3,7 @@
 
 **Start here**
 - [[Installation and setup|Installation]]
+- [[Linux and SteamOS|Linux]]
 - [[Quick Start|Quick-Start]]
 - [[Concepts]]
 

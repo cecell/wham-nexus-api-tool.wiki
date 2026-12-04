@@ -23,6 +23,7 @@ address, `<file#>` a file number from `files` ([[Concepts]]). The game is Skyrim
 ## A. Get started
 
 - **Download it** — [Releases](https://github.com/cecell/wham-nexus-api-tool/releases) or the [Nexus page](https://www.nexusmods.com/skyrimspecialedition/mods/198793) → [[Installation]]
+- **Use it on Linux or a Steam Deck** — `nexus-api-tool-<version>-linux-x86_64.tar.gz` → [[Linux and SteamOS|Linux]]
 - **Put it on PATH** — `$env:Path += ";C:\tools\nexus-api-tool"` → [[Installation|Installation#put-it-on-path]]
 - **Set my API key** — `setx NEXUS_API_KEY "your key"` → [[Installation|Installation#set-your-api-key]]
 - **Know which commands need the key** — → [[Installation|Installation#set-your-api-key]]

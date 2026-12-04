@@ -1,6 +1,7 @@
 # Installation and setup
 
 Download, unzip, set your API key, choose the game, run it in a terminal. nexus-api-tool needs 64-bit Windows and nothing else.
+On Linux or a Steam Deck, see [[Linux and SteamOS|Linux]] (from the release after 0.5.2).
 
 ## What it does
 
@@ -100,11 +101,13 @@ nexus-api-tool 0.5.2
 | `nexus-api-tool-settings.json` | the projects folder of the description projects (`settings --projects-root`) |
 | `nexus-api-tool.lock` | lets several copies running at once share the pacing |
 
-They are written beside the exe, or in `%LOCALAPPDATA%\nexus-api-tool` when that folder can't be written. The
+They are written beside the exe, or in `%LOCALAPPDATA%\nexus-api-tool` when that folder can't be written (on Linux
+`~/.local/share/nexus-api-tool`; see [[Linux|Linux#its-own-files]]). The
 environment variable `NEXUS_API_TOOL_DATA_DIR` names another folder for all of them (the tests use it).
 
 ## See also
 - [[Quick Start|Quick-Start]]: your first ten minutes
+- [[Linux and SteamOS|Linux]]: the Linux build
 - [[Concepts]]: mod ids, file numbers, games, the APIs
 - [[Command Index|Command-Index]]: every command and option
 - More tasks: [[I want to ...|I-Want-To]]

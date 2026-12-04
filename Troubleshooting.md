@@ -119,6 +119,10 @@ first ([[Scripting with JSON|Scripting-with-JSON#accented-text-in-powershell]]).
 Look at `uploaded` in the output. `true`: the file IS on the page; don't run it again, that uploads a second copy.
 `false`: no file was created from the upload; check the mod's files, then try again ([[Uploading Files|Uploading-Files]]).
 
+## Linux: "GLIBC_2.38 not found", "Permission denied" or a certificate problem
+
+See [[Linux and SteamOS|Linux#troubleshooting]].
+
 ## See also
 - [[Exit Codes|Exit-Codes]] · [[Rate Limits and Usage|Rate-Limits-and-Usage]] · [[Command Index|Command-Index]]
 - More tasks: [[I want to ...|I-Want-To]]
